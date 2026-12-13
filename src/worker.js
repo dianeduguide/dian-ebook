@@ -5,7 +5,7 @@
 // an hour. Everything else on the site (the page, images, styles) is served
 // straight from public/ and never reaches this code.
 
-import bookPdf from "../book/250-in-JAMB-A1-in-WAEC-Joshua-John.pdf";
+import bookPdf from "../book/250-in-JAMB-A1-in-WAEC-Joshua-John-compact.pdf";
 
 const FILE_NAME = "250-in-JAMB-A1-in-WAEC-Joshua-John.pdf";
 const LINK_LIFETIME_SECONDS = 60 * 60;
